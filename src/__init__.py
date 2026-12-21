@@ -1,0 +1,1 @@
+"""Warehouse slotting optimiser package."""
