@@ -1,0 +1,67 @@
+{
+  "Random": {
+    "mean_travel_m": 148.925,
+    "median_travel_m": 148.0,
+    "p90_travel_m": 202.0,
+    "mean_lines": 7.988,
+    "travel_per_line_m": 18.643590385578367,
+    "proxy_objective": 31.701544582000615,
+    "max_aisle_pick_share": 0.10987314304790519
+  },
+  "ABC velocity": {
+    "mean_travel_m": 109.92766666666667,
+    "median_travel_m": 108.0,
+    "p90_travel_m": 154.0,
+    "mean_lines": 7.988,
+    "travel_per_line_m": 13.761600734434985,
+    "proxy_objective": 22.79366037066664,
+    "max_aisle_pick_share": 0.17263395092638958
+  },
+  "Optimised (annealing)": {
+    "mean_travel_m": 99.858,
+    "median_travel_m": 97.0,
+    "p90_travel_m": 144.0,
+    "mean_lines": 7.988,
+    "travel_per_line_m": 12.50100150225338,
+    "proxy_objective": 20.975958608112972,
+    "max_aisle_pick_share": 0.17935236187614756
+  },
+  "headline": {
+    "optimised_vs_abc_pct": 9.160265993092425,
+    "optimised_vs_random_pct": 32.947456773543735,
+    "abc_vs_random_pct": 26.185887751105145,
+    "annealing": {
+      "iterations": 150000,
+      "accepted_swaps": 43246,
+      "proxy_start": 22.79366037066664,
+      "proxy_best": 20.97595860811305,
+      "history_step": 750,
+      "chosen_affinity_weight": 0.025,
+      "weight_sweep_train": [
+        {
+          "affinity_weight": 0.01,
+          "train_mean_travel_m": 105.548
+        },
+        {
+          "affinity_weight": 0.02,
+          "train_mean_travel_m": 104.65133333333333
+        },
+        {
+          "affinity_weight": 0.025,
+          "train_mean_travel_m": 100.52666666666667
+        },
+        {
+          "affinity_weight": 0.03,
+          "train_mean_travel_m": 103.83266666666667
+        }
+      ]
+    },
+    "n_skus": 240,
+    "n_slots": 240,
+    "n_train_orders": 3000,
+    "n_test_orders": 3000,
+    "mean_lines_test": 7.988,
+    "heavy_skus": 14,
+    "seed": 42
+  }
+}
